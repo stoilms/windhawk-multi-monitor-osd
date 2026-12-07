@@ -4,7 +4,7 @@ All notable changes to **Windows 11 Multi-Monitor OSD** (`win11-multi-monitor-os
 
 ## Releases
 
-### `v1.0` — 2026-12-06
+### `v1.0` — 2026-12-06 ([PR #14](https://github.com/stoilms/windhawk-multi-monitor-osd/pull/14))
 - Promoted `v1.0-rc6` to **`v1.0`** to match the official release published on the [Windhawk mods gallery](https://windhawk.net/mods/win11-multi-monitor-osd).
 - Updated `README.md` with Windhawk mods gallery installation instructions and updated project docs (`CHANGELOG.md`, `docs/ROADMAP.md`, `docs/TESTING.md`, `AGENTS.md`) for the finalized `v1.0` milestone.
 
