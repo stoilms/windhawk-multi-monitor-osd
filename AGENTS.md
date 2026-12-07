@@ -16,3 +16,10 @@
   - List concise, user-facing and notable technical changes as `- ` bullet points.
 - When a version is submitted to or updates a Windhawk mods gallery PR (`ramensoftware/windhawk-mods`), add a standalone note line right below that version's bullets linking to the gallery PR (e.g. `Submitted to Windhawk mods gallery in [ramensoftware/windhawk-mods#<N>](...)` or `Updated [ramensoftware/windhawk-mods#<N>](...)`).
 - Keep in-progress release candidates under ``## Unreleased / Release Candidates (targeting `v<major>.<minor>`)``. When finalizing a milestone release (e.g. `v1.0` after gallery approval), add a dedicated release section for the final version while preserving prior version history below.
+
+## Windhawk Gallery Fork (`stoilms/windhawk-mods`)
+- Keep `main` on `stoilms/windhawk-mods` as a pure mirror of `ramensoftware/windhawk-mods:main` (`0 ahead, 0 behind`). Never commit directly to `main` on the fork.
+- Before opening a gallery PR, sync `stoilms/windhawk-mods:main` to `ramensoftware/windhawk-mods:main` (fast-forward only, no merge commits) and create a dedicated feature branch off `main` (e.g. `win11-multi-monitor-osd-v1.1`).
+- Delete the feature branch on `stoilms/windhawk-mods` once the upstream PR is merged.
+- Keep GitHub Actions disabled on `stoilms/windhawk-mods` so upstream scheduled/deploy workflows do not run on the fork (upstream CI still runs on PRs to `ramensoftware/windhawk-mods`).
+
