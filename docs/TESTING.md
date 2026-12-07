@@ -59,10 +59,10 @@ Uncloaked primary OSD window 0x... (when previously cloaked)
 - [x] **Throttled fullscreen scan & quiet logs:** Enable **Hide on fullscreen monitors**, hold Volume Up/Down continuously for a couple seconds, and verify smooth responsiveness and clean `Mod logs` without per-tick `Synced mirror` / `Skipping mirror` spam.
 - [x] **Clean mod disable/re-enable:** Trigger the OSD (including in a mode where primary is cloaked, e.g. `Only monitor with mouse cursor` on a secondary monitor), toggle the mod **OFF** in Windhawk → verify no ghost mirror overlays remain, the primary OSD reappears normally on key press, and `explorer.exe` remains stable. Toggle the mod **ON** again → verify multi-monitor mirroring resumes immediately without restarting `explorer.exe`.
 
-### v1.0 Verification Items
-- [ ] **Clean compile:** Compile in Windhawk (`1.0`, including `<windhawk_utils.h>`, `InternalGetWindowText`, and `SetThreadDpiAwarenessContext`) with zero compiler errors or warnings.
-- [ ] **Renamed mod & Details tab:** Verify `win11-multi-monitor-osd` / **Windows 11 Multi-Monitor OSD** formatting, **Related Mods** section, embedded screenshot, `@license Apache-2.0`, and author links (`@github`, `@twitter`, `@homepage`).
-- [ ] **Unload / reload stability:** Trigger the OSD and toggle the mod **OFF** and back **ON** several times; confirm clean unload without crashes (`INFINITE` worker thread join) and normal OSD behavior.
+### Verified in v1.0
+- [x] **Clean compile:** Compile in Windhawk (`1.0`, including `<windhawk_utils.h>`, `InternalGetWindowText`, and `SetThreadDpiAwarenessContext`) with zero compiler errors or warnings.
+- [x] **Renamed mod & Details tab:** Verify `win11-multi-monitor-osd` / **Windows 11 Multi-Monitor OSD** formatting, **Related Mods** section, embedded screenshot, `@license Apache-2.0`, and author links (`@github`, `@twitter`, `@homepage`).
+- [x] **Unload / reload stability:** Trigger the OSD and toggle the mod **OFF** and back **ON** several times; confirm clean unload without crashes (`INFINITE` worker thread join) and normal OSD behavior.
 
 ### Additional Verification Items
 - [x] **Position setting sync:** Open `Settings → System → Notifications → Indicators from keyboard actions → Position of on-screen indicators` and switch between **Bottom center**, **Top left**, and **Top center**. Verify secondary monitors immediately match the new position without restarting `explorer.exe`.
