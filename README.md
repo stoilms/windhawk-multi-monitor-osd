@@ -1,8 +1,5 @@
 # Windhawk: Windows 11 Multi-Monitor OSD
 
-> [!NOTE]
-> This mod is currently awaiting review for the official Windhawk mods gallery ([ramensoftware/windhawk-mods#8376](https://github.com/ramensoftware/windhawk-mods/pull/8376)). In the meantime, it is fully usable via [manual installation](#installation-manual--development-testing) below.
-
 <img src="./docs/screenshot.jpg" alt="Windows 11 Multi-Monitor OSD" width="340" align="left" />
 
 A [Windhawk](https://windhawk.net/) mod for Windows 11 that displays the native **"Indicators from keyboard actions"** On-Screen Display (volume, brightness, keyboard brightness, mute, airplane mode, camera privacy, etc.) on **all connected monitors simultaneously**.
@@ -11,7 +8,7 @@ Windows 11 currently only shows these indicators on the primary monitor and only
 
 <br clear="left"/>
 
-## Features (v1.0-rc6)
+## Features (v1.0)
 
 - **Per-monitor include/exclude filter (optional):** Exclude or include specific monitors by comma-separated monitor numbers ordered left-to-right, then top-to-bottom (e.g. `1, 2` or `2,3`), applying to all monitors including the primary monitor.
 - **Show on all monitors:** Mirrors the native Windows 11 OSD live onto every secondary display (or the selected target display).
@@ -33,13 +30,22 @@ All settings support live reload without restarting `explorer.exe`.
 | **Monitor filter mode** | `Exclude listed monitors` *(default)*, `Only include listed monitors` | Whether **Filtered monitor numbers** excludes or exclusively includes monitors (applies to all monitors including primary). |
 | **Filtered monitor numbers** | Comma-separated numbers, e.g. `1, 2` or `2,3` *(empty = disabled)* | Monitor numbers ordered **left-to-right, then top-to-bottom**. |
 
-## Installation (Manual / Development Testing)
+## Installation
+
+The mod is available in the official [Windhawk mods gallery](https://windhawk.net/mods/win11-multi-monitor-osd):
 
 1. Install [Windhawk](https://windhawk.net/) on your Windows 11 machine.
-2. Open Windhawk and click **Create a new mod** (bottom-right).
-3. Replace the entire editor contents with [`win11-multi-monitor-osd.wh.cpp`](./win11-multi-monitor-osd.wh.cpp).
-4. Click **Compile mod** and then **Exit editing mode**.
-5. Press your Volume or Brightness keys to see the OSD appear across all monitors.
+2. Open Windhawk, go to the **Explore** tab, and search for **Windows 11 Multi-Monitor OSD**.
+3. Click **Install** (or **Details → Install**).
+4. Press your Volume or Brightness keys to see the OSD appear across all monitors.
+
+### Manual / Development Installation
+
+To install or test a local build manually instead:
+
+1. Open Windhawk and click **Create a new mod** (bottom-right).
+2. Replace the entire editor contents with [`win11-multi-monitor-osd.wh.cpp`](./win11-multi-monitor-osd.wh.cpp).
+3. Click **Compile mod** and then **Exit editing mode**.
 
 See [Changelog](./CHANGELOG.md) for full version history.
 

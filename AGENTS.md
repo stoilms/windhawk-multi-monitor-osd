@@ -1,7 +1,7 @@
 # Repository Rules & Versioning Policy
 
 ## Versioning Policy
-- Only release **major.minor** versions (e.g. `0.3`, `0.4`, `1.0`) to `main`, GitHub Releases, and tags. The current target milestone is `1.0`.
+- Only release **major.minor** versions (e.g. `0.3`, `0.4`, `1.0`) to `main`, GitHub Releases, and tags. The latest released milestone is `1.0`.
 - While developing a feature on a branch / Pull Request, mark it as a **release candidate** (`v<major>.<minor>-rc<N>`, starting at `v0.X-rc1`):
   - Use the RC label in commit messages (e.g. `Feat v0.3-rc1: ...`, `Fix v0.3-rc2: ...`).
   - Use the RC label in the PR title (e.g. `Feat v0.3-rc1: Skip fullscreen monitors`) and update the PR title whenever the RC increments.

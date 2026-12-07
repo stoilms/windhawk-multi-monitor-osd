@@ -2,7 +2,17 @@
 
 All notable changes to **Windows 11 Multi-Monitor OSD** (`win11-multi-monitor-osd`) are documented here.
 
-## Unreleased / Release Candidates (targeting `v1.0`)
+## Releases
+
+### `v1.0` — 2026-12-06 ([PR #14](https://github.com/stoilms/windhawk-multi-monitor-osd/pull/14))
+- Promoted `v1.0-rc6` to **`v1.0`** to match the official release published on the [Windhawk mods gallery](https://windhawk.net/mods/win11-multi-monitor-osd).
+- Updated `README.md` with Windhawk mods gallery installation instructions and updated project docs (`CHANGELOG.md`, `docs/ROADMAP.md`, `docs/TESTING.md`, `AGENTS.md`) for the finalized `v1.0` milestone.
+
+Merged into Windhawk mods gallery in [ramensoftware/windhawk-mods#8376](https://github.com/ramensoftware/windhawk-mods/pull/8376)
+
+---
+
+## `v1.0` Release Candidates
 
 ### `v1.0-rc6` — 2026-12-05 ([PR #11](https://github.com/stoilms/windhawk-multi-monitor-osd/pull/11))
 - Replaced timed worker-thread waits in `Wh_ModInit` and `Wh_ModUninit` with unbounded waits (`WaitForMultipleObjects` / `WaitForSingleObject(..., INFINITE)`) and added `ShutdownWorkerThread()` with a `WM_QUIT` fallback so the mod cannot unload while the worker thread is still running.
